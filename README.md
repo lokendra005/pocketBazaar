@@ -1,6 +1,16 @@
-# Welcome to your Expo app 👋
+# Pocket Bazaar – Mini E-Commerce App 🛍️
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A React Native e-commerce app built with Expo, featuring product browsing, shopping cart, checkout, and order history.
+
+## Features
+
+- ✅ **Product Listing** - Browse products from FakeStore API
+- ✅ **Product Details** - View detailed product information
+- ✅ **Shopping Cart** - Add/remove items, manage quantities
+- ✅ **Checkout** - Form validation and order placement
+- ✅ **Order History** - View previous orders stored locally
+- ✅ **Cart Persistence** - Cart saved to AsyncStorage
+- ✅ **Dark Mode Support** - Automatic theme switching
 
 ## Get started
 
